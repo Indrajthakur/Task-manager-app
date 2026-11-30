@@ -282,3 +282,114 @@
         padding: 24px;
     }
 }
+
+/* =================================
+   NOTIFICATION SOUND SETTINGS
+================================= */
+
+.sound-settings {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(420px, calc(100% - 32px));
+    max-height: 85dvh;
+    overflow-y: auto;
+    padding: 26px;
+
+    background: var(--bg-card);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.sound-settings::backdrop {
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(6px);
+}
+
+.sound-settings h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.sound-settings p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.sound-settings label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.sound-settings select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+.sound-settings select:focus {
+    border-color: #8b5cf6;
+}
+
+.sound-settings button {
+    width: 100%;
+    min-height: 46px;
+    padding: 13px;
+    margin-top: 10px;
+
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+#previewSoundBtn {
+    background: rgba(139, 92, 246, 0.12);
+    color: #a78bfa;
+    border: 1px solid #8b5cf6;
+}
+
+#saveSoundBtn {
+    background: linear-gradient(135deg, #8b5cf6, #7138ff);
+    color: white;
+}
+
+#closeSoundBtn {
+    background: var(--bg-hover);
+    color: var(--text-secondary);
+}
+
+.sound-settings button:hover {
+    filter: brightness(1.15);
+}
+
+@media (max-width: 480px) {
+    .sound-settings {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .sound-settings h2 {
+        font-size: 19px;
+    }
+
+    .header-actions {
+        flex-wrap: wrap;
+    }
+}

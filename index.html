@@ -438,6 +438,13 @@
                             data-priority="low">
                             Low
                         </button>
+                        <button
+    id="soundSettingsBtn"
+    type="button"
+    aria-label="Notification sound settings"
+    title="Change notification sound">
+    🔊
+</button>
 
                     </div>
 
@@ -554,6 +561,38 @@
 </script>
 
 <script type="module" src="./js/pwa.js"></script>
+<!-- Notification Sound Settings -->
+
+<dialog id="soundSettingsModal" class="sound-settings">
+
+    <h2>🔔 Notification Settings</h2>
+
+    <p>Choose your notification sound.</p>
+
+    <label for="notificationSound">Alert sound</label>
+
+    <select id="notificationSound">
+        <option value="chime">Soft Chime</option>
+        <option value="digital">Digital Beep</option>
+        <option value="bell">Classic Bell</option>
+        <option value="alarm">Alarm</option>
+        <option value="silent">Silent</option>
+    </select>
+
+    <button type="button" id="previewSoundBtn">
+        ▶ Preview Sound
+    </button>
+
+    <button type="button" id="saveSoundBtn">
+        Save Preferences
+    </button>
+
+    <button type="button" id="closeSoundBtn">
+        Cancel
+    </button>
+
+</dialog>
+<script type="module" src="./js/sounds.js"></script>
 
 </body>
 

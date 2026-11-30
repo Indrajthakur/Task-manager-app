@@ -1,4 +1,4 @@
-
+import { playNotificationSound } from "./sounds.js";
 /* ================================
    NOTIFICATIONS
 ================================ */
@@ -7,6 +7,7 @@ let notificationTimer;
 
 // Show notification
 export function showNotification(message, type = "success") {
+        void playNotificationSound();
 
     // Remove previous notification
     const existing = document.querySelector(".app-notification");
